@@ -1,0 +1,16 @@
+.env
+api.log
+*.pid
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+.venv/
+venv/
+node_modules/
+.ipynb_checkpoints/
+.DS_Store
